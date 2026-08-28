@@ -1,0 +1,6 @@
+{
+  "name": "MtaaniRide",
+  "description": "Production-grade East African ride-hailing platform connecting riders, drivers, and platform administrators with real-time dispatch, M-Pesa payments, live tracking, and fare calculation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
